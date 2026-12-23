@@ -31,7 +31,7 @@ modules:
         CARGO_HOME: /run/build/air/cargo-home
         # Location of the pub packages from pubspec-sources.json
         PUB_CACHE: /run/build/air/pub-cache
-        AIR_BUILD_NUMBER: '1668'
+        AIR_BUILD_NUMBER: '1698'
     build-commands:
       # Configure
       - printf '\n[env]\nAIR_BUILD_NUMBER = "%s"\n' "$AIR_BUILD_NUMBER" >> .cargo/config.toml
